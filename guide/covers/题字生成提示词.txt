@@ -1,0 +1,9 @@
+片名题字由内置 image_gen 工具生成，使用以下提示词。列车、轨道和环境均由正片 Blender 工程另设摄影机渲染。
+
+Use case: logo-brand
+Asset type: a standalone hand-painted Chinese film title typography layer on real transparency, to be typeset over a rendered train film cover. Wide horizontal landscape canvas, as wide as possible.
+Text verbatim: "杭德市域铁路"
+Create one single long horizontal line with these SIX simplified Chinese characters reading from left to right 杭 德 市 域 铁 路. No spaces, no quotation marks. Every character legible. Be especially careful with 域, 铁 and 路. Use the exact simplified 铁, not 鐵.
+Art direction: a bespoke, majestic Chinese xingkai brush calligraphic title, very assured thick & thin ink strokes by a master contemporary Chinese calligrapher with tasteful forward momentum like a fast train. Slightly rightward, energetic, confident and cinematic. Keep orthodox correct character structure, easily read at thumbnail size. Handsome generous brushwork, deep saturated near-black ink, occasional natural dry-brush streaks breaking the edge of a tapered stroke, bold bodies of the strokes. Lively subtle differences in character size and rhythm, with the first 杭 slightly larger. Strong balance, coherent connected energy, no collision of glyphs. The last 路 ends with a tasteful slightly long rising swash. Sophisticated opening credits for a beautiful contemporary cinematic railway travelogue.
+Composition: a single row of six characters centered horizontally and vertically, using the whole width, all stroke extremities visible with a little transparent margin on every edge. Keep the six characters on the same baseline, no stacking.
+The only marks in the file are the dark calligraphic ink of the six title characters. Transparent background, all negative spaces open. No color gradients, no paint splashes, no underline, no extra strokes underneath, no red seal, no border, no emblems, no English, no subtitles, no additional text, no paper, no scenery.

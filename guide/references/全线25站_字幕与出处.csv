@@ -1,0 +1,26 @@
+﻿导览顺序,区域,区段,站名,短介绍,字幕入点秒,字幕出点秒,起始帧,结束帧含,逐站版入点秒,逐站版出点秒,参考来源
+1,杭州,杭州地铁 10 号线,黄龙体育中心站,双塔下启程,2.2,4.4,56,110,2.2,3.28,https://ori.hangzhou.com.cn/ornews/content/2022-04/22/content_8235283.htm
+2,杭州,杭州地铁 10 号线,文三路站,换乘 19 号线,2.2,4.4,56,110,3.28,4.4,https://zjnews.zjol.com.cn/yc/qmt/202611/t20261107_32014536.shtml
+3,杭州,杭州地铁 10 号线,学院路站,换乘 2 号线,4.4,6.6,111,165,4.4,5.48,https://zjnews.zjol.com.cn/yc/qmt/202611/t20261107_32014536.shtml
+4,杭州,杭州地铁 10 号线,翠柏路站,西湖文教区,4.4,6.6,111,165,5.48,6.6,https://zzhz.zjol.com.cn/ycpd/zhwgrym/202610/t20261029_31995782.shtml
+5,杭州,杭州地铁 10 号线,北大桥站,逛大悦城,6.6,8.6,166,215,6.6,7.6,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+6,杭州,杭州地铁 10 号线,和睦站,纸伞映站厅,6.6,8.6,166,215,7.6,8.6,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+7,杭州,杭州地铁 10 号线,花园岗站,汽车北站旁,8.6,10.4,216,260,8.6,9.48,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+8,杭州,杭州地铁 10 号线,渡驾桥站,西塘河畔,8.6,10.4,216,260,9.48,10.4,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+9,杭州,杭州地铁 10 号线,祥园路站,北部软件园,10.4,12.32,261,308,10.4,11.36,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+10,杭州,杭州地铁 10 号线,杭行路站,城北万象城,10.4,12.32,261,308,11.36,12.32,https://www.hzzx.gov.cn/cshz/content/2026-09/04/content_9298387.htm
+11,杭州,杭州地铁 10 号线,金德路站,运河村旁,12.32,14.28,309,357,12.32,13.28,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+12,杭州,杭州地铁 10 号线,逸盛路站,果蔬集散地,12.32,14.28,309,357,13.28,14.28,https://hznews.hangzhou.com.cn/chengshi/content/2022-02/18/content_8174976.htm
+13,杭州,杭州地铁 10 号线,双陈站,疏港公路口,14.28,16.16,358,404,14.28,15.2,https://hznews.hangzhou.com.cn/chengshi/content/2026-10/23/content_9350158.htm
+14,杭州,杭州地铁 10 号线,云会站,金色菱格顶,14.28,16.16,358,404,15.2,16.16,https://zj.people.com.cn/n2/2026/0905/c186327-41687655.html
+15,杭州,杭州地铁 10 号线,东山漾站,沿仁河大道北上,16.16,18.04,405,451,16.16,17.08,https://startup.aliyun.com/city/yh/info/4601
+16,杭州,杭州地铁 10 号线,仁和站,杭州北大门,16.16,18.04,405,451,17.08,18.04,https://startup.aliyun.com/city/yh/info/4601
+17,杭州,杭德市域铁路,启航路站,杭德线起点,18.04,20.04,452,501,18.04,19.04,https://zjnews.zjol.com.cn/yc/qmt/202609/t20260903_31888624.shtml
+18,德清,杭德市域铁路,八字桥站,北上首座高架站,18.04,20.04,452,501,19.04,20.04,https://guoqi.zjol.com.cn/yw/202408/t20240806_30449569.shtml
+19,德清,杭德市域铁路,下渚湖站,水乡芦荡,20.04,22.2,502,555,20.04,21.12,https://commons.wikimedia.org/wiki/File:Xiazhu_Swamp_-_panoramio.jpg
+20,德清,杭德市域铁路,舞阳站,高架转地下,20.04,22.2,502,555,21.12,22.2,https://zjnews.zjol.com.cn/yc/qmt/202611/t20261107_32014536.shtml
+21,德清,杭德市域铁路,地信小镇站,凤栖湖畔,22.2,24.16,556,604,22.2,23.16,https://dqnews.zjol.com.cn/dqnews/system/2022/09/09/033820730.shtml
+22,德清,杭德市域铁路,春晖公园站,春赏郁金香,22.2,24.16,556,604,23.16,24.16,https://tidenews.com.cn/news.html?id=3059717
+23,德清,杭德市域铁路,德清体育中心站,亚运排球赛场,24.16,26.08,605,652,24.16,25.12,https://zjnews.zjol.com.cn/zjnews/202308/t20230824_26133676.shtml
+24,德清,杭德市域铁路,浙工大莫干山校区站,走进浙江工业大学,24.16,29.76,605,744,25.12,29.76,https://www.sina.cn/news/detail/5356608206146263.html
+25,德清,杭德市域铁路,德清高铁站,接续宁杭高铁,29.76,33.92,745,848,29.76,33.92,https://www.china-emu.cn/RailRoads/Station/?Station=%E5%BE%B7%E6%B8%85
