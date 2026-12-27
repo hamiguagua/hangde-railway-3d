@@ -1,0 +1,2094 @@
+{
+  "version": 1,
+  "repo": "hamiguagua/hangde-railway-3d",
+  "tag": "v1.0.0",
+  "files": [
+    {
+      "path": "HD30-Real/campaign/check.py",
+      "group": "source",
+      "bytes": 2156,
+      "sha256": "d2e6b789686338e885b0f5da7d22d85ca03f0f1253c497ea87d1a81bb60c683e"
+    },
+    {
+      "path": "HD30-Real/campaign/design.cjs",
+      "group": "source",
+      "bytes": 5243,
+      "sha256": "5e0fb94c2a2302ced6292af8bfa73af9af4f2a07097288d06617392107f8ec57"
+    },
+    {
+      "path": "HD30-Real/campaign/photograph.py",
+      "group": "source",
+      "bytes": 9024,
+      "sha256": "f02f2a249c9fbafc7a20790a70e7c890676ab82c90cc9e4a4af11f59f7af56f8"
+    },
+    {
+      "path": "HD30-Real/campaign/press.cjs",
+      "group": "source",
+      "bytes": 4406,
+      "sha256": "8b14f82c3ab389c7d4b1c6c806d204f4ceceb4fe6fbae9a7229771d09fec8436"
+    },
+    {
+      "path": "HD30-Real/campaign/publish.cjs",
+      "group": "source",
+      "bytes": 2175,
+      "sha256": "ab592c9664a3e3a5f5111970fe3742d1031c294507216af90539a18df81a3f99"
+    },
+    {
+      "path": "HD30-Real/campaign/work/coverMaster.json",
+      "group": "source",
+      "bytes": 1612,
+      "sha256": "b01847438bfe267aa2cc37bfe86a21c7789b8f73a333ee8285cb3729bcab1e28"
+    },
+    {
+      "path": "HD30-Real/src/apron.py",
+      "group": "source",
+      "bytes": 5807,
+      "sha256": "d8a6cf183850c22c811e56ec005aeb9a3aa78032d37bd73047cc4068b8239dd7"
+    },
+    {
+      "path": "HD30-Real/src/axistrees.py",
+      "group": "source",
+      "bytes": 7955,
+      "sha256": "8292f9dd602600a5a194f8cbb73a695ccfc6ca7333722b03328d73d82de24233"
+    },
+    {
+      "path": "HD30-Real/src/banks.py",
+      "group": "source",
+      "bytes": 7656,
+      "sha256": "fd036c9b9886bcc7a4db1401cb69ef1d292d25afab8c40e1108d39d718a06cb5"
+    },
+    {
+      "path": "HD30-Real/src/basin.py",
+      "group": "source",
+      "bytes": 9078,
+      "sha256": "a17024408829d9c5d30111e06f1bc3f0cf058883383932436f16a673944c0615"
+    },
+    {
+      "path": "HD30-Real/src/bend.py",
+      "group": "source",
+      "bytes": 18283,
+      "sha256": "71de9414c6dcef202061c006958d122b1dc8f1fc77eda1c2f7312ecf91750f7a"
+    },
+    {
+      "path": "HD30-Real/src/cab.py",
+      "group": "source",
+      "bytes": 11559,
+      "sha256": "eb0ac488122aec3b60e1fad278ddbf69e8a42e2ee814e8625a78dcfe7d2b5925"
+    },
+    {
+      "path": "HD30-Real/src/campus_roof.py",
+      "group": "source",
+      "bytes": 5741,
+      "sha256": "ebcfe5c95d687ebac7c7bb21eeebc4c30c4b9892bba506187c5fd7af3aa19123"
+    },
+    {
+      "path": "HD30-Real/src/cinema.py",
+      "group": "source",
+      "bytes": 9327,
+      "sha256": "3d9559992aa34e5ee4ff38c8f5670ff8647038d5dfc085e2d9c444aa9296e8f0"
+    },
+    {
+      "path": "HD30-Real/src/clay_render.py",
+      "group": "source",
+      "bytes": 1190,
+      "sha256": "4d003b49947a4f341e91c284b14ea92f81673d71d971e17182d8da2072c7b558"
+    },
+    {
+      "path": "HD30-Real/src/coach.py",
+      "group": "source",
+      "bytes": 9327,
+      "sha256": "17fc1813c7cea3ef1c6bd148b6bab19952664a79e7e5112f68a413684a2d0d3f"
+    },
+    {
+      "path": "HD30-Real/src/coachtrim.py",
+      "group": "source",
+      "bytes": 7249,
+      "sha256": "fd628a315cd6e5df1e27825c1d566f967b1baa7e83e7bcb5acbd618a543d8e1c"
+    },
+    {
+      "path": "HD30-Real/src/coachwork.py",
+      "group": "source",
+      "bytes": 12416,
+      "sha256": "acb41d692c683762812cbb350a80fa5ecae8886db02682ddd9ace2799b02828b"
+    },
+    {
+      "path": "HD30-Real/src/college.py",
+      "group": "source",
+      "bytes": 10087,
+      "sha256": "1afe8fb74a9617183d3cffba1fa9f29de40162d796e3819a573a3af414b93ccb"
+    },
+    {
+      "path": "HD30-Real/src/commons.py",
+      "group": "source",
+      "bytes": 10484,
+      "sha256": "3c78e20a17b13d0a5d84fcd1c2fb369d5ef62e112d4a892f78e488caf51e7cd7"
+    },
+    {
+      "path": "HD30-Real/src/commuter.py",
+      "group": "source",
+      "bytes": 9577,
+      "sha256": "292ed095fc651f4f78963813f9a1546c9884c4de4315a6ff0db61f38bf095e08"
+    },
+    {
+      "path": "HD30-Real/src/crown.py",
+      "group": "source",
+      "bytes": 5537,
+      "sha256": "54ab39ae9fd5693223669e8aacd88a5a1d7524c79f7ec743134e2ae8624e14c8"
+    },
+    {
+      "path": "HD30-Real/src/deqing.py",
+      "group": "source",
+      "bytes": 19235,
+      "sha256": "b67f55b3e05988f8bcf3fc19fb95317e1fba10e51ae8876f25b9264ae6d6aa57"
+    },
+    {
+      "path": "HD30-Real/src/dest.json",
+      "group": "source",
+      "bytes": 6894,
+      "sha256": "cbddcda950cd2c8d1e5dcbd6edee1aaced0c9062f2499ca77e2e6de1fa60aff6"
+    },
+    {
+      "path": "HD30-Real/src/district.py",
+      "group": "source",
+      "bytes": 17117,
+      "sha256": "74f0e847d38e4b18dce134b06e489f70c0440a226e155347a23db8dd8e878877"
+    },
+    {
+      "path": "HD30-Real/src/drive.py",
+      "group": "source",
+      "bytes": 3318,
+      "sha256": "bc2af41759adbf1278e5993a89bbfd019ffcab31a1b99f78035fc67a0229b45b"
+    },
+    {
+      "path": "HD30-Real/src/driver.py",
+      "group": "source",
+      "bytes": 9985,
+      "sha256": "be756954f00e895eee6072a2c6816877f8dafdc9ebb71f41ade93d89df47893e"
+    },
+    {
+      "path": "HD30-Real/src/dump3.py",
+      "group": "source",
+      "bytes": 2552,
+      "sha256": "363cebc35a2318508f085323921b9a5edfbe336c56d6165b11dd02873e467794"
+    },
+    {
+      "path": "HD30-Real/src/engrave.py",
+      "group": "source",
+      "bytes": 1143,
+      "sha256": "cb0462891b28ed1a6568233c40549e44bff21a9369a509eaaf7ae102265f8927"
+    },
+    {
+      "path": "HD30-Real/src/gateway.py",
+      "group": "source",
+      "bytes": 14646,
+      "sha256": "09dd4a6bb6ca8c6562d983a6e3a138c975f0d487047891f965cd4352c8baf394"
+    },
+    {
+      "path": "HD30-Real/src/glide.py",
+      "group": "source",
+      "bytes": 3948,
+      "sha256": "a2709c9be60e19c91d5f2d848b5cf1bcbc6a5a4fd1adf3ed322f72e2ea526f1d"
+    },
+    {
+      "path": "HD30-Real/src/grade.py",
+      "group": "source",
+      "bytes": 2193,
+      "sha256": "e371d08b003aedda3eee7cf7972ac1afde2d65e12dc600f84a41f85b6d3a31a1"
+    },
+    {
+      "path": "HD30-Real/src/hlsports.py",
+      "group": "source",
+      "bytes": 9283,
+      "sha256": "55f156cfc8781ee30a4fcee46a76983131f85056961d9ae9c8e1acfc65ed7d7a"
+    },
+    {
+      "path": "HD30-Real/src/landscape.py",
+      "group": "source",
+      "bytes": 13199,
+      "sha256": "af1039b49c5826e333d4ed9d06436c1070058a9c5e1e1f93ffa63382aac8f400"
+    },
+    {
+      "path": "HD30-Real/src/main.py",
+      "group": "source",
+      "bytes": 4626,
+      "sha256": "39c0e05fc948e35e9db3f3d6f8287c855aa8f15918e822073f20b0ca6a569939"
+    },
+    {
+      "path": "HD30-Real/src/marsh.py",
+      "group": "source",
+      "bytes": 9938,
+      "sha256": "7c63099c055bd74f26bc19bef9de35d74e281c3ff454f0ca446feda85bd9eb1b"
+    },
+    {
+      "path": "HD30-Real/src/mrtplatform.py",
+      "group": "source",
+      "bytes": 6468,
+      "sha256": "c4c6d939196ebcff77c4a18d422399f545f68922a94b9b93a0f7cc5fc7dddec0"
+    },
+    {
+      "path": "HD30-Real/src/nature.py",
+      "group": "source",
+      "bytes": 4323,
+      "sha256": "9c55a4617fdef8e1c397572478e1ea3b93a58b7a06f9e8796c3c02ceda8ebaae"
+    },
+    {
+      "path": "HD30-Real/src/noseform.py",
+      "group": "source",
+      "bytes": 8186,
+      "sha256": "ec53b4287a7384b5fedac43568c79d9e86c1a458d8f967b196103f4b085b6ad6"
+    },
+    {
+      "path": "HD30-Real/src/open-signs.json",
+      "group": "source",
+      "bytes": 36460,
+      "sha256": "540941ae8cb4115af310953483b39f97a3d453e28c4a677740e6041bf04eacc1"
+    },
+    {
+      "path": "HD30-Real/src/optics.py",
+      "group": "source",
+      "bytes": 6047,
+      "sha256": "89fd3c471cffd36076e04b93ba915619bc57536ad64f091a8243b2c8324b6608"
+    },
+    {
+      "path": "HD30-Real/src/outdoors.py",
+      "group": "source",
+      "bytes": 10553,
+      "sha256": "72902775f7da64a46b267d93b0f5eedce684f02ab5179ee11d3dd8afc834a5ba"
+    },
+    {
+      "path": "HD30-Real/src/pack3.py",
+      "group": "source",
+      "bytes": 7329,
+      "sha256": "893e18c4152038fb5025c6c8c8bc378c58d0a0bcfc40798a09b668fce1f48f6b"
+    },
+    {
+      "path": "HD30-Real/src/patina.py",
+      "group": "source",
+      "bytes": 5984,
+      "sha256": "286a87ae8815167dcb8feb9848925cd5392953bedefa4216131fd6f6d3ef9c3c"
+    },
+    {
+      "path": "HD30-Real/src/pave.py",
+      "group": "source",
+      "bytes": 3269,
+      "sha256": "d7280db47c614760a2860bd4d2b2fb8a2cf7a7919f2a5ab9a6d285b01794c205"
+    },
+    {
+      "path": "HD30-Real/src/people.py",
+      "group": "source",
+      "bytes": 7479,
+      "sha256": "7898fd1578ce2436a545261e559c73c6ebab61b82683718aa0e75a7c4ad188e3"
+    },
+    {
+      "path": "HD30-Real/src/plugs.py",
+      "group": "source",
+      "bytes": 6419,
+      "sha256": "ec3ded094d06790de198ad14c8008185d623dee9e5e189eaa309894b0111ebd4"
+    },
+    {
+      "path": "HD30-Real/src/polders.py",
+      "group": "source",
+      "bytes": 18171,
+      "sha256": "f0f783c971ea0507ec14f901d8845bbab8101e019dcebc37c994618292f63edc"
+    },
+    {
+      "path": "HD30-Real/src/portal.py",
+      "group": "source",
+      "bytes": 6499,
+      "sha256": "d43cc6ee7739fd1065004bdda3584c916eb3aad64e0215ed779195be14a1da4a"
+    },
+    {
+      "path": "HD30-Real/src/railcore.py",
+      "group": "source",
+      "bytes": 13599,
+      "sha256": "7cd443fc47a19e77d94fd3e20c16e52e404d8efc7bfe6d38a5cdd9f1fbfcacec"
+    },
+    {
+      "path": "HD30-Real/src/real.py",
+      "group": "source",
+      "bytes": 5844,
+      "sha256": "ef5ba86d1242bab086f03ec439650ef879f7e27909efe2aa1025bf77e994e082"
+    },
+    {
+      "path": "HD30-Real/src/river.py",
+      "group": "source",
+      "bytes": 12990,
+      "sha256": "114402adb56cbb6c65e65e33dd0223dac5ad4245b65724baf1096877d17de406"
+    },
+    {
+      "path": "HD30-Real/src/roads.py",
+      "group": "source",
+      "bytes": 3533,
+      "sha256": "52345caa59c54ea4d92234d92ee179f0f247b34da19412c04a056d8fcdef1499"
+    },
+    {
+      "path": "HD30-Real/src/route30.py",
+      "group": "source",
+      "bytes": 1901,
+      "sha256": "a304fe981f8a6222fb9d733f0e42174e197ce9542d6f9349e46dd66cdd1fbc7f"
+    },
+    {
+      "path": "HD30-Real/src/rural.py",
+      "group": "source",
+      "bytes": 4813,
+      "sha256": "507a5532008526f0f37068bbbb3c7fcbb6607e504152c7573d79f58df4395e84"
+    },
+    {
+      "path": "HD30-Real/src/screen.htm",
+      "group": "source",
+      "bytes": 30164,
+      "sha256": "f1197dacb5af6850d507007f58eabfdaea790fd894fe34487ad42449258134c6"
+    },
+    {
+      "path": "HD30-Real/src/sweep.py",
+      "group": "source",
+      "bytes": 2507,
+      "sha256": "e55a1183160b152e9ab710db5fcc0d5bd387fdbc4f4ff86ed4ec109fd282eb48"
+    },
+    {
+      "path": "HD30-Real/src/systems.py",
+      "group": "source",
+      "bytes": 8191,
+      "sha256": "f676e948aa7a7051e5ef4ef12da54d9fe54142def710468591068a22e23d1a3d"
+    },
+    {
+      "path": "HD30-Real/src/terminus.py",
+      "group": "source",
+      "bytes": 27567,
+      "sha256": "3459d187bf7f819bfefe34e32c68b053a1d3b95e656000f29f0a611c273e5ec8"
+    },
+    {
+      "path": "HD30-Real/src/town.py",
+      "group": "source",
+      "bytes": 17924,
+      "sha256": "62c969d182e6889d15b48eb9560ad8796484bd60cc318277fb18b8da7bccb55c"
+    },
+    {
+      "path": "HD30-Real/src/trackwork.py",
+      "group": "source",
+      "bytes": 7468,
+      "sha256": "5edff623f7a20f1b72d61696e4120ffa1bd324e4258ea26a916c138b0bfadaec"
+    },
+    {
+      "path": "HD30-Real/src/trees/dawn.npz",
+      "group": "source",
+      "bytes": 8227500,
+      "sha256": "f0d4ffd41a923165f83399b3fe03f87c0aa2aa05d1b115748b4b7aa21c95a219"
+    },
+    {
+      "path": "HD30-Real/src/trees/island_tree_02.bin",
+      "group": "source",
+      "bytes": 40686576,
+      "sha256": "427d69ccc1ea12d1fb9c6af89691563b4a097f39a6f34c15be6e45ef5e5fd4ce"
+    },
+    {
+      "path": "HD30-Real/src/trees/island_tree_02.gltf",
+      "group": "source",
+      "bytes": 8545,
+      "sha256": "d8c5d9ead41cdbef91a648f40ff60470faa19eb3a7010e59e44cb1a01250f75d"
+    },
+    {
+      "path": "HD30-Real/src/trees/shrub0.npz",
+      "group": "source",
+      "bytes": 3333348,
+      "sha256": "be1604a1b545645d4d1918b899e7333a731c839650bd72fe8ffd0b54ac1cfefa"
+    },
+    {
+      "path": "HD30-Real/src/trees/shrub1.npz",
+      "group": "source",
+      "bytes": 2575360,
+      "sha256": "1adeb2529d4fe7141945e9ee4389ab13aa851a71e0c2be59398fb0e7e011912e"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_arm_1k.jpg",
+      "group": "source",
+      "bytes": 688305,
+      "sha256": "ada61dd4fad023e699b6314b8b76590017b301719bf74ffc9e20b95893ed62b6"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_branches_arm_1k.jpg",
+      "group": "source",
+      "bytes": 484806,
+      "sha256": "9e3f82263247ce4f619692cea4c4f6fe9936ff465a86623481849062642c7d05"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_branches_diff_1k.jpg",
+      "group": "source",
+      "bytes": 528304,
+      "sha256": "bee5ec22196e9e31ad0c95a5a9b4636571cc0124d5bb27a92f1e307d289cc60d"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_branches_nor_gl_1k.jpg",
+      "group": "source",
+      "bytes": 819101,
+      "sha256": "2d67393ba76a0f49cf965fa0c99d8c16268e71e87b1203d35539bfdb971a514e"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_diff_1k.jpg",
+      "group": "source",
+      "bytes": 738738,
+      "sha256": "8fc20397ab5d514c119d7a025868414d78e436138d3867a4b7ba12334a72ec3a"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_leaves_arm_1k.jpg",
+      "group": "source",
+      "bytes": 489476,
+      "sha256": "90da3a072dbcb052715b1313b9dbc69a4aa8a09a31a4b3868411a2bb51d72037"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_leaves_diff_1k.jpg",
+      "group": "source",
+      "bytes": 191886,
+      "sha256": "f56d762a1507754752abf164cc12acbc1e87ce87fa609ac44b98a1b0037c89d8"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_leaves_nor_gl_1k.jpg",
+      "group": "source",
+      "bytes": 379443,
+      "sha256": "07ba461c0c95da4e49a42981766bdb6191d4c3c4d815796c082266dcc3cecdb8"
+    },
+    {
+      "path": "HD30-Real/src/trees/textures/island_tree_02_nor_gl_1k.jpg",
+      "group": "source",
+      "bytes": 1157226,
+      "sha256": "1580d5a42d02f4ede51bfb03972ab0aef3d8acafbd3692276879171007bb70ec"
+    },
+    {
+      "path": "HD30-Real/src/underground.py",
+      "group": "source",
+      "bytes": 1346,
+      "sha256": "244b4d9059bf5d3067cda7a703f80b98227da9bdeb5d65027711c5b9ffc9e0c4"
+    },
+    {
+      "path": "HD30-Real/src/uni.py",
+      "group": "source",
+      "bytes": 14507,
+      "sha256": "7a0be51d6ca90d0e9663fbee78271006da72989ea226b0cacbce93cb48373340"
+    },
+    {
+      "path": "HD30-Real/src/varnish.py",
+      "group": "source",
+      "bytes": 7582,
+      "sha256": "bbb9206cf2c8345a21967b1ff73ef9b07449bb44c3724fe618bdad1656641f0c"
+    },
+    {
+      "path": "HD30-Real/src/viewer3.htm",
+      "group": "source",
+      "bytes": 34126,
+      "sha256": "9ad62517676d203bfa4257f81988da6d1522cd94289c5c6406cf8f5804223c6b"
+    },
+    {
+      "path": "HD30-Real/src/wardrobe.py",
+      "group": "source",
+      "bytes": 16932,
+      "sha256": "8af2feb8cbd693eb72b10c5a0a032630d064f813281c127451810a8c6f95f67a"
+    },
+    {
+      "path": "HD30-Real/src/waterside.py",
+      "group": "source",
+      "bytes": 9218,
+      "sha256": "4d63db1b93b60e52edb9966f75343aa069409b1dc3a6862820c1c095a9fb6fb0"
+    },
+    {
+      "path": "HD30-Real/src/west.py",
+      "group": "source",
+      "bytes": 10667,
+      "sha256": "56250f3106de482e616c9da5371a03f38d6cc838edc2f71f3bc16041b90569fd"
+    },
+    {
+      "path": "HD30-Real/src/zjut.py",
+      "group": "source",
+      "bytes": 6012,
+      "sha256": "782612c421a75b0a3835675b09461873ba5e7c173887ca1c9d554a3d310f48f4"
+    },
+    {
+      "path": "HD30-Real/tex/scan/asphalt_03_Diffuse.jpg",
+      "group": "source",
+      "bytes": 788840,
+      "sha256": "95ad02e2631c41cf9fdd6a37596cf75adb4fb8a8b6880567cc78ed1c41dc5681"
+    },
+    {
+      "path": "HD30-Real/tex/scan/asphalt_03_Rough.jpg",
+      "group": "source",
+      "bytes": 590105,
+      "sha256": "069b6ea342aaad04fd1582f59c16fbbe5c7a6f0f3a87bc9d57648ed53336fb3a"
+    },
+    {
+      "path": "HD30-Real/tex/scan/brick_wall_11_Diffuse.jpg",
+      "group": "source",
+      "bytes": 817558,
+      "sha256": "af3b21728bc0ab2ad2e5166e22ca8ece9b1caed3d5bec883f936ad7ea482992c"
+    },
+    {
+      "path": "HD30-Real/tex/scan/brick_wall_11_Rough.jpg",
+      "group": "source",
+      "bytes": 318478,
+      "sha256": "924d2690cb2a7f32eff5c574e9bbd6ab4c96bd039250eef416e971f033121453"
+    },
+    {
+      "path": "HD30-Real/tex/scan/brushed_concrete_Diffuse.jpg",
+      "group": "source",
+      "bytes": 847278,
+      "sha256": "4054ed6eb65cd063356ffb4a88706b7d7b78c5435051c48bf0ee64290f04bc8c"
+    },
+    {
+      "path": "HD30-Real/tex/scan/brushed_concrete_Rough.jpg",
+      "group": "source",
+      "bytes": 701983,
+      "sha256": "24da5e4c3d17b7db1b4764b3cd1fd5c5680c27ef2c86e0d6a312f74d2d0599bd"
+    },
+    {
+      "path": "HD30-Real/tex/scan/clean_asphalt_Diffuse.jpg",
+      "group": "source",
+      "bytes": 697630,
+      "sha256": "ddf9224e9cfa3eb2998d9097e4cd34bd3630c85e0e6798e5a0a000415a684083"
+    },
+    {
+      "path": "HD30-Real/tex/scan/clean_asphalt_Rough.jpg",
+      "group": "source",
+      "bytes": 641634,
+      "sha256": "2280be133c104eb04370b625ebcc7f6709d2173b43ae2cd15a0074c26f492bf9"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_floor_02_Diffuse.jpg",
+      "group": "source",
+      "bytes": 776097,
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_floor_02_Rough.jpg",
+      "group": "source",
+      "bytes": 318550,
+      "sha256": "c7f026a611b7859903c61ec7fd4574944157223e9e7796413dd6e2a66eaeac7a"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_floor_worn_02_Diffuse.jpg",
+      "group": "source",
+      "bytes": 708284,
+      "sha256": "ff489f9196bb19d908981f4e9cde48f915a9860986b6718357c04e8a088bb744"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_floor_worn_02_Rough.jpg",
+      "group": "source",
+      "bytes": 253558,
+      "sha256": "3035395368dc4e1e23424f566bac0cb21326fa42a4a9af7031e5467d4ba42150"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_panels_Diffuse.jpg",
+      "group": "source",
+      "bytes": 702619,
+      "sha256": "f7f9d5102b2daa199b42cae7d67d0b7a2977d98d80f45c302f93454224ebd140"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_panels_Rough.jpg",
+      "group": "source",
+      "bytes": 236018,
+      "sha256": "256ddcddfdf011be8ba397a3ccc92fd98ba452f57fab44e5db6d1aefb5d9286f"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_tile_facade_Diffuse.jpg",
+      "group": "source",
+      "bytes": 625160,
+      "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_tile_facade_Rough.jpg",
+      "group": "source",
+      "bytes": 336419,
+      "sha256": "4b59a6267c5301b61ad9c4498a9a09eaced6d448f1e503164f8b9cbf2408a62e"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_wall_009_Diffuse.jpg",
+      "group": "source",
+      "bytes": 626688,
+      "sha256": "59811fad71658323462287b072eef22ebb857c13bba63eeff34842a4d4dba8fe"
+    },
+    {
+      "path": "HD30-Real/tex/scan/concrete_wall_009_Rough.jpg",
+      "group": "source",
+      "bytes": 766943,
+      "sha256": "109424f91c6c385b7c2b5791e2d9f8c9d082d9d5665dae42c35df96410ea05d1"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_tile_02_Diffuse.jpg",
+      "group": "source",
+      "bytes": 681382,
+      "sha256": "e1cfc5e6de6282f677cbffa736db8e56ea0983464599659164666d7900db7137"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_tile_02_Rough.jpg",
+      "group": "source",
+      "bytes": 266540,
+      "sha256": "024d6821a5c5e4f6aeee36933dd6eb936494b454cab7e158301bbd1d7fafccf2"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_tile_Diffuse.jpg",
+      "group": "source",
+      "bytes": 676597,
+      "sha256": "9df48b66055588708d446e69f37ea6146b8d5d3df54cd1ff088ec688acdca95c"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_tile_Rough.jpg",
+      "group": "source",
+      "bytes": 674755,
+      "sha256": "0bb28aebdb75b850714f936bfb180ffcbb6607342f925ad27f0bfcb5a31ca8de"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_wall_Diffuse.jpg",
+      "group": "source",
+      "bytes": 957272,
+      "sha256": "a971fd7ad16322fb8731cfacb593224ceca24dd2eaf77724a5a84a1de50d17f1"
+    },
+    {
+      "path": "HD30-Real/tex/scan/granite_wall_Rough.jpg",
+      "group": "source",
+      "bytes": 380892,
+      "sha256": "e158fffb5af9e30ec181237fe8063a33c7eaa6fe1b74518b35daec54a1b1f3b9"
+    },
+    {
+      "path": "HD30-Real/tex/scan/smooth_concrete_floor_Diffuse.jpg",
+      "group": "source",
+      "bytes": 861674,
+      "sha256": "079587ae48fb3e2bfb0d0f9209eb75dc26ee30e213403d96377a30f6f6955092"
+    },
+    {
+      "path": "HD30-Real/tex/scan/smooth_concrete_floor_Rough.jpg",
+      "group": "source",
+      "bytes": 488628,
+      "sha256": "89082ede1efd3a60fd600a49e381a5822c89ee3bf75456ad883b3057190042a5"
+    },
+    {
+      "path": "HD30-Real/tex/scan/tree_small_02_Diffuse.jpg",
+      "group": "source",
+      "bytes": 863246,
+      "sha256": "4e0093f407b3a1120a36de49a48ebe5a465a9a9b77e361c7a3e66866e115e404"
+    },
+    {
+      "path": "HD30-Real/tex/scan/tree_small_02_Rough.jpg",
+      "group": "source",
+      "bytes": 507997,
+      "sha256": "2039e90e000a6cb14d8b38c7f25b6a428b489cecbc400327f89c511b22ae5c7b"
+    },
+    {
+      "path": "HD30-Real/tex/sky/industrial_sunset_02_puresky.hdr",
+      "group": "source",
+      "bytes": 4132592,
+      "sha256": "439d7e99b34bd3727896d9a06247d4bd80d8276f208f4fdefce919ce74b602c3"
+    },
+    {
+      "path": "HD30-Real/tex/sky/kloofendal_overcast_puresky.hdr",
+      "group": "source",
+      "bytes": 4335717,
+      "sha256": "312b1b04b7f10057a4f1418abc59d1166c8933cc93fc72051502edaf8d6b2fcd"
+    },
+    {
+      "path": "HD30-Real/tex/sky/qwantani_late_afternoon_puresky.hdr",
+      "group": "source",
+      "bytes": 4429634,
+      "sha256": "d1c4d610811b7b94328d67fa48fc107078af21318197e5b937310c825d72074d"
+    },
+    {
+      "path": "HD30-Real/许可与署名.txt",
+      "group": "source",
+      "bytes": 1908,
+      "sha256": "635eda4adbfe19cd839f84bb29ed968753a05fddaf05e5663bdf3f982ea68031"
+    },
+    {
+      "path": "杭德实景参考库_37秒/17个镜头与参考编号.csv",
+      "group": "reference",
+      "bytes": 2637,
+      "sha256": "febb28d8a9b190f9baf8938bdcfab5981d101032bd53cdde4dbbfc136c9716c9"
+    },
+    {
+      "path": "杭德实景参考库_37秒/先读我.txt",
+      "group": "reference",
+      "bytes": 503,
+      "sha256": "1b282428911c953e69def5f13a63a3f7b2ad5cf4c8d9e631cd5b3ac32c3ed3a0"
+    },
+    {
+      "path": "杭德实景参考库_37秒/全线25站_字幕与出处.csv",
+      "group": "reference",
+      "bytes": 4148,
+      "sha256": "bf51602bdaeaedb5d60a509628e3e986461c16f26f0d0ab77243acaeacba0070"
+    },
+    {
+      "path": "杭德实景参考库_37秒/建模参考网址.csv",
+      "group": "reference",
+      "bytes": 11949,
+      "sha256": "211d454e98c385e10e0cef1bfd2fb5680767b7e13c2fe9f0f6969da7dc20553d"
+    },
+    {
+      "path": "杭德实景参考库_37秒/素材出处.csv",
+      "group": "reference",
+      "bytes": 23280,
+      "sha256": "5364d0d51ed38d2d498ff537319f049200dc4708dc0ceb22e7936fc5e43f7107"
+    },
+    {
+      "path": "杭德实景参考库_37秒/网络视频与作者.csv",
+      "group": "reference",
+      "bytes": 2846,
+      "sha256": "53f39e5f166634447461e81953a28dae7ec6b1bd7fb22c7e7bdc99a8fbd4ac1e"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "group": "prores",
+      "bytes": 3583268194,
+      "sha256": "ec0fc7308f1d19fc312311fc763b259119e03ba3eb38c3abab3dbbccdff43e2b"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/02_片名与25站字幕_4K透明.mov",
+      "group": "edit",
+      "bytes": 51714356,
+      "sha256": "eca254efb34649201ceb96b147040202364543dd328b261fc6be7f6bc28bcaef"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/03_杭德市域铁路_母版剪辑.blend",
+      "group": "edit",
+      "bytes": 90893,
+      "sha256": "f7e7e734e7195e099916767125186f6bc2a8df33572051494408a3bfa1ab158c"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/HD37_25fps.edl",
+      "group": "edit",
+      "bytes": 3252,
+      "sha256": "f16a6d3684fac23147588afff277ea1394dbf9d0f9d48eb8bbcb83c76af87eb4"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/使用说明.txt",
+      "group": "edit",
+      "bytes": 3026,
+      "sha256": "b0ab3382da431851fe7ad83eddefc12899bdd3ac9c01a299bae0d76da8c55ab4"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/文件校验_SHA256.txt",
+      "group": "edit",
+      "bytes": 756,
+      "sha256": "b7e75b3cc9545a068a41ae6edeee2057da2ccc62212989f1ea9a6065ab2aba01"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/杭德_原创器乐.wav",
+      "group": "edit",
+      "bytes": 7104044,
+      "sha256": "172d18d9a0dd6eb5bc7d5ef1106352fe857b219ec0a97fe705f503bdcbc493c2"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/杭德_环境与列车.wav",
+      "group": "edit",
+      "bytes": 7104044,
+      "sha256": "cadc3eccfcc2ffb3bef3f840751552be36136d2e3578381225f7d796db8292e6"
+    },
+    {
+      "path": "杭德市域铁路_37秒_后期母版/镜头表_25fps.csv",
+      "group": "edit",
+      "bytes": 1365,
+      "sha256": "71b55799e79b6c2ff82ddf7c970b938e44d64a11d6a0e7ff99a954a8d74004ea"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/01_西湖晨光.blend",
+      "group": "project",
+      "bytes": 39190860,
+      "sha256": "5a8d9b8864948f3c6d2445eb1999bedd83348b70434b2230ee91ba618c04839f"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/02_杭州发车.blend",
+      "group": "project",
+      "bytes": 28760292,
+      "sha256": "4b696694916b92ab4a6d3921891ca67a45704c3575d637121623cd010072b970"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/03_客室光影.blend",
+      "group": "project",
+      "bytes": 2578188,
+      "sha256": "7d903962adfafdd1cc94e8c7ff306cf3cdab53a31c0af8258c5c3bca9b56923c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/04_隧道追光.blend",
+      "group": "project",
+      "bytes": 12717369,
+      "sha256": "15474a5410ab493988af6169814d1ec0204cba0cbf06cb5f30ba2914ef581c31"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/05_穿越隧道.blend",
+      "group": "project",
+      "bytes": 15902280,
+      "sha256": "d6c8e8a7184ac9341b9d2b719983e10be2fdf2d4c6a8e28167e2ea513f84260c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/06_车窗倒影.blend",
+      "group": "project",
+      "bytes": 48791642,
+      "sha256": "5b7aa799e38a5829d214280cc49d55ede029a566dcf0b4ae25f756c5f14ffe48"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/07_银黄四节车.blend",
+      "group": "project",
+      "bytes": 56724554,
+      "sha256": "e93e7ff2939f3a3d12ba985ed68314d428aaf66240bb9af75f8c45e88907f340"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/08_掠过田野.blend",
+      "group": "project",
+      "bytes": 47046163,
+      "sha256": "6ee01b1e0a53cdc17b892eaa131a9fa801c4cea322c9c0a77c90db1e4db80583"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/09_桥塔在前.blend",
+      "group": "project",
+      "bytes": 48450862,
+      "sha256": "5d227face2d5f9c313d4cf22901f01d93f574ebf8e4ded569a097fedee0f6279"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/10_飞跨东苕溪.blend",
+      "group": "project",
+      "bytes": 65300247,
+      "sha256": "323025a26f2e15d1d05a21f5a92695190e7a34ab94b6d85c9e5f00f3e3a3a880"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/11_下渚湖.blend",
+      "group": "project",
+      "bytes": 49667075,
+      "sha256": "44318be5bae43fc15ee945cd203884519079bf1532a113e11644865bed7f48ef"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/12_凤栖湖畔.blend",
+      "group": "project",
+      "bytes": 46340087,
+      "sha256": "7696f78b7dc188bdfe9c046bb06e87463e15d1d403b7e66a0228d678d73ddb3a"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/13_浙工大莫干山校区站.blend",
+      "group": "project",
+      "bytes": 2824536,
+      "sha256": "0319bd804da5eeffbe4d1341afa5c392ceece5bc5445a8d71ae7f8f151941e50"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/14_浙江工业大学.blend",
+      "group": "project",
+      "bytes": 50526470,
+      "sha256": "9a68445754516ce1a528c8414c29040d7ad17d698b9bf0d84b55075739f563dd"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/15_终点进站.blend",
+      "group": "project",
+      "bytes": 14200534,
+      "sha256": "c41472d7405ecc29ab6468f8519c225ccca6dee34d5981ccbefd753cc3a96fd2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/16_列车到站.blend",
+      "group": "project",
+      "bytes": 18875754,
+      "sha256": "03340dfff9274e49ae7989c5e941a9959479c1c850df41e59a531fdb95229920"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_三维场景/17_德清站.blend",
+      "group": "project",
+      "bytes": 19273649,
+      "sha256": "29bd23737d77c490470a89797a650e5af871d914b7d705d7a899d7220007dc14"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/01_试渲五个关键画面.cmd",
+      "group": "project",
+      "bytes": 201,
+      "sha256": "5d480eb43bd939ea2ec90d27a160b359a1a9fc9885e57e296cc2825cff6d8d01"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/14_浙工大校园中轴_备用航拍_4K无声.mp4",
+      "group": "project",
+      "bytes": 90397526,
+      "sha256": "e548960b811218f851eed27409945dfbcd561f8d22cb17704ad7fa49d850c810"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T00.png",
+      "group": "project",
+      "bytes": 381615,
+      "sha256": "dc4f4d769017d89405ab1a81659753ad3bb49fa379663f8b6c131583fed9d886"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T01.png",
+      "group": "project",
+      "bytes": 291653,
+      "sha256": "40d7565d9b1284ef1fc9d5ae520d4fc0a073e205f6b327ebaea679978682d261"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T02.png",
+      "group": "project",
+      "bytes": 247145,
+      "sha256": "e1815f653ccaba68eb18cf9f7eebaa3e266226715d374835ea983048027b2a36"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T03.png",
+      "group": "project",
+      "bytes": 244135,
+      "sha256": "81e68ffb1e274338c88f3248f1cf6858cc71125bbe4ad205990e9350b219f70b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T04.png",
+      "group": "project",
+      "bytes": 241057,
+      "sha256": "c4f0d65d04d483441a81a9b397774689b51bae365d8bc4da59f161eaa2098f56"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T05.png",
+      "group": "project",
+      "bytes": 266716,
+      "sha256": "b775b99b9f98f5a9118e3d248e61691e834915c22a7621541d3a273509f6bbfb"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T06.png",
+      "group": "project",
+      "bytes": 240838,
+      "sha256": "7df386de732bb245e52cac7ce756a47736653f0013163c4fa1b55fbcb40b11ad"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T07.png",
+      "group": "project",
+      "bytes": 234281,
+      "sha256": "96f5efec99f4419266899f197b813a783f47916d42109481ac91bd0438a8226e"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T08.png",
+      "group": "project",
+      "bytes": 241430,
+      "sha256": "93d22f4614c4e7cea64a5006db8773c1075eb59c36dce7a1ddf404dc962d9ab5"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T09.png",
+      "group": "project",
+      "bytes": 273592,
+      "sha256": "d7cc84e11e1f9e49a9a94950ba81484c4ad79fa5ce5482b3e776b61e31409efc"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T10.png",
+      "group": "project",
+      "bytes": 238547,
+      "sha256": "465f28c79bf08c142ea07485481ef60b8dea358d0a8b233a8f763c41dcce4f4a"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T11.png",
+      "group": "project",
+      "bytes": 269740,
+      "sha256": "36542cefbcc0333e49c85f5b11ae47228828a3b734ab7944434a79e38a6a65ce"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T12.png",
+      "group": "project",
+      "bytes": 376358,
+      "sha256": "afcd8947489b940d9d8dfc81167e88451c803fe184023e100a198651584c80bd"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T13.png",
+      "group": "project",
+      "bytes": 127976,
+      "sha256": "86a4b30692640800fb94a6d416cb0f8c4756c01a3f2fd0d10784b784da4d68a6"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T14.png",
+      "group": "project",
+      "bytes": 183388,
+      "sha256": "16a967ac9d19ed4e1580aa286bc8eb367909b45394ee7c3b116631979fc6b908"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/T15.png",
+      "group": "project",
+      "bytes": 289585,
+      "sha256": "9e551b86e76bc21a90861c53c4f09488b605b2d66d7248e42a154254829f7387"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/end.png",
+      "group": "project",
+      "bytes": 34881,
+      "sha256": "ff4eb2d027f5901c74ba18137bdbd2eda0ebdc479e6a8a97493f7c5188dee654"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/footer.png",
+      "group": "project",
+      "bytes": 34178,
+      "sha256": "3aac0641f6b78007c0e21eb45a7c1fa4394da5b497f3a2a46aed921a7c8f3b21"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/start.png",
+      "group": "project",
+      "bytes": 35392,
+      "sha256": "260eb80f274add4be2864cb1072dba1f6740e6f01c90b57c5bceade3afb0d336"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/字幕图层/std.png",
+      "group": "project",
+      "bytes": 34753,
+      "sha256": "e5738abe69699c1001327a23c5ac941e9fd9824af8c71d8bb3f96a8751defe2c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T00.png",
+      "group": "project",
+      "bytes": 379311,
+      "sha256": "e260ee71f51817b493afef79936680c16976c3d13ed52638ed822ebcdff9d3f1"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T01.png",
+      "group": "project",
+      "bytes": 290801,
+      "sha256": "86f4e74625ed529d7e7a604e7450ace5e78e4d5bfda43a07411b802948387b9c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T02.png",
+      "group": "project",
+      "bytes": 246120,
+      "sha256": "6b7ba9fbc0d6ed80e52324bf6e05df753b7a875b467e6df656f0de738e88abae"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T03.png",
+      "group": "project",
+      "bytes": 242917,
+      "sha256": "5f429dd001ed69e131286f4c9e06dc39f2b62d9a7401dc58b653e779dd9d8dd2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T04.png",
+      "group": "project",
+      "bytes": 239950,
+      "sha256": "a5310e703246e20c3952623dac95e8f1c6b14c2a57ba23098fa35424c5e11fb6"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T05.png",
+      "group": "project",
+      "bytes": 265411,
+      "sha256": "c07ac1553acf7dcda2ed8257b976fb956ed407559f690bbf638cdf1cc5402da2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T06.png",
+      "group": "project",
+      "bytes": 240114,
+      "sha256": "22a943082438ba122e6dccf3f89196f36753e54ce07044d88a82818ca809d012"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T07.png",
+      "group": "project",
+      "bytes": 233466,
+      "sha256": "d984a6c4bf2566e668e3daf5d98379553730d26728a0f1e3dbf7c262c1bd0fc3"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T08.png",
+      "group": "project",
+      "bytes": 240537,
+      "sha256": "8a456a4c26915ba144a542cfd514b828d48e924ac80a09e31ae2614ad4d1c2b2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T09.png",
+      "group": "project",
+      "bytes": 272523,
+      "sha256": "f9a084fba2c10753fda8470787c38c99ec8bc4ab14a345613b2a5712df84dfda"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T10.png",
+      "group": "project",
+      "bytes": 237240,
+      "sha256": "650c06c7d28c76c74a2fb4f40cfd865f10e67de0cca8ddbdadb706233c0fc012"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T11.png",
+      "group": "project",
+      "bytes": 268690,
+      "sha256": "b040588a2265aee7e5fa80a9008dc70111491a93a5325dd6a93557eafebaac03"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T12.png",
+      "group": "project",
+      "bytes": 374930,
+      "sha256": "51ae2aca4460e1612114b8e6939620547fd520af96cdf794570867b4e19e1dd8"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T13.png",
+      "group": "project",
+      "bytes": 127848,
+      "sha256": "f050dc3264f595ca18a361cec195533e1def84a7b5ab2af3397dca4d342cff3c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T14.png",
+      "group": "project",
+      "bytes": 182819,
+      "sha256": "608f6cbd836fffc77adfd905db19871eecf138da3eafdbc64ae22e730498d174"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/T15.png",
+      "group": "project",
+      "bytes": 286298,
+      "sha256": "6c59aa1f348815ac2aa96eb00aae3dd153dd49fe62c9800a2a828880cae3912f"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/end.png",
+      "group": "project",
+      "bytes": 34828,
+      "sha256": "772b87f95cf720b91dbc4c2e9532097434e6b05eca10ef31364016aaf9a242cf"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/footer.png",
+      "group": "project",
+      "bytes": 34173,
+      "sha256": "4b80153cca82d7e305ae74c2a5e7d2b89ed493f5b680e26ad6434f191687d3a3"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/start.png",
+      "group": "project",
+      "bytes": 35324,
+      "sha256": "84b9bd47a9b0ce70cef33212de38c2b6dbc4e11712498cea848abaf2170e2b90"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/总装字幕/std.png",
+      "group": "project",
+      "bytes": 34702,
+      "sha256": "d6e22533fd7bac040fb86605a1bc64b93d6ebad556e3b0f6f6c72cde8eefe6ad"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/时间轴.json",
+      "group": "project",
+      "bytes": 17735,
+      "sha256": "5827c370d6fb1e33e4ba2bb2457c9b9d0c193ef858e2e4cc8dc838f6fb5c87d0"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/杭德_37秒混音.wav",
+      "group": "project",
+      "bytes": 7104044,
+      "sha256": "41135bdb1f1f5fbe07bf6832eb1a4f7d9b0c43efbbcd45cb2501d22975b0a26f"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/杭德_原创器乐.wav",
+      "group": "project",
+      "bytes": 7104044,
+      "sha256": "172d18d9a0dd6eb5bc7d5ef1106352fe857b219ec0a97fe705f503bdcbc493c2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/杭德_环境与列车.wav",
+      "group": "project",
+      "bytes": 7104044,
+      "sha256": "cadc3eccfcc2ffb3bef3f840751552be36136d2e3578381225f7d796db8292e6"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_后期/杭德市域铁路_37秒_4K无字幕.mp4",
+      "group": "clean",
+      "bytes": 891548544,
+      "sha256": "665e690e37cafdb8b179ec7934585d60ce44c9f259a40fc82571fca5c21b0ba0"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/02_重渲全片4K.cmd",
+      "group": "project",
+      "bytes": 200,
+      "sha256": "831ad75139f20dbd91824af3d5280d3943b509e8ac4ddffeb154f3b06cb44418"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_只重新剪辑.cmd",
+      "group": "project",
+      "bytes": 200,
+      "sha256": "9faae55dc366377d9ee7c836b94f51399089fd69fc775c50e6965952dadaded4"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_字幕与时间表/01_成片同步_双站并排.srt",
+      "group": "project",
+      "bytes": 1618,
+      "sha256": "f663b8a98c3f2802baf086e2a4d394dec4725204d850b138633d602933db5afd"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_字幕与时间表/02_逐站单条_25站.srt",
+      "group": "project",
+      "bytes": 1832,
+      "sha256": "c8ec5e37c1016d8684f0ef12e405a33d64ea3d027fe9ec3a2d64174418b81597"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_字幕与时间表/03_仅杭德段_9站.srt",
+      "group": "project",
+      "bytes": 685,
+      "sha256": "483b74e844e6675fa3fe60333e798587775998970abffdd1d15e57496213bce3"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_字幕与时间表/17个镜头与参考编号.csv",
+      "group": "project",
+      "bytes": 2637,
+      "sha256": "febb28d8a9b190f9baf8938bdcfab5981d101032bd53cdde4dbbfc136c9716c9"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/03_字幕与时间表/全线25站_字幕与出处.csv",
+      "group": "project",
+      "bytes": 4148,
+      "sha256": "bf51602bdaeaedb5d60a509628e3e986461c16f26f0d0ab77243acaeacba0070"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/17镜头_三维场景核对.csv",
+      "group": "project",
+      "bytes": 3314,
+      "sha256": "2f0d0ff3bd8fcfa0255b9f05eac74a5df9a30dc4645d56d413fedb81f1dc2eeb"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0029_西湖晨光.png",
+      "group": "project",
+      "bytes": 8547054,
+      "sha256": "d2705b6a34c33b723a18481d198789ece46e3f06ef6fd5d19b5c469d0ee3409b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0138_列车客室.png",
+      "group": "project",
+      "bytes": 9557948,
+      "sha256": "885ff18ab78ecd4462da0431738b536e02d74036115776b46da7bf69fc9c7908"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0191_隧道追光.png",
+      "group": "project",
+      "bytes": 8633339,
+      "sha256": "ae534417f5339f9001ea7a97f2678a8b83676ec17dfd7375777941a1b8472867"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0323_弯道跟拍.png",
+      "group": "project",
+      "bytes": 9235431,
+      "sha256": "0c186afb51045b73f9f34c841c424a8ba8424737a502b2ee743dc61277f32cfd"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0365_四节编组.png",
+      "group": "project",
+      "bytes": 11534109,
+      "sha256": "03c754430a4ad9661cede7e8937f6a323e442d7924c9c1d0d309fd96b4a4f540"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0477_东苕溪大桥.png",
+      "group": "project",
+      "bytes": 12480551,
+      "sha256": "4e3f10fdcec8cf29a1abbf7fa5c185793e4e8f3237c99d987e0262a7bd37dcb2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0725_浙江工业大学.png",
+      "group": "project",
+      "bytes": 9448374,
+      "sha256": "9a365ea09f1766cfbb8b8dde00b479c322e36710b0d07cb922baeb4b9518f7fb"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0783_减速进站.png",
+      "group": "project",
+      "bytes": 8690857,
+      "sha256": "8985e935317c256a3b0546abaf8d1f64831f387aeb56eedd52eae5d7c89b12cc"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0846_站台开门.png",
+      "group": "project",
+      "bytes": 8736365,
+      "sha256": "41fcf68b184804a908b5d280971618b8e00fa5cc4699d54fd26d7fc491c7c713"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/4K剧照/0886_国铁德清站.png",
+      "group": "project",
+      "bytes": 8973763,
+      "sha256": "cf4706f68d89ae6aef350033b4e673dd2b827eda328d17284c1e11aabe6bd5f5"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/三维材质与植被来源.csv",
+      "group": "project",
+      "bytes": 3752,
+      "sha256": "902ac1b723028ea93fa27dcc4e923c0a91e40c762abfb3cbecb905d36a5e0832"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/三维模型查看.html",
+      "group": "project",
+      "bytes": 12362654,
+      "sha256": "26c30f36a7fe56a3f0b07700533b34010fd0fd8fa4da8b99582dcd2e528bd35f"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/三维重建与使用范围.txt",
+      "group": "project",
+      "bytes": 3961,
+      "sha256": "428ac5f0adc8a1ca36c62fd9b42db74c53516fb9a62e8230e11e50f91cd54530"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/主摄影机_抽查帧参数.csv",
+      "group": "project",
+      "bytes": 3182,
+      "sha256": "29d2806d48e5a561a8123281afc7d7808941e9e5136054b4f3372c3cf12e2791"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/全片17镜头.jpg",
+      "group": "project",
+      "bytes": 1972709,
+      "sha256": "ab61213d59a524592e8f886dfdd91809ada74c8b9c12d38a00b63d4fb5d13e72"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/内置贴图_逐镜头核对.csv",
+      "group": "project",
+      "bytes": 25393,
+      "sha256": "087fd5ee09947d02ea4737c45f943192cb47c596880c2e88c88e7d38fa77b3ff"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/建模参考网址.csv",
+      "group": "project",
+      "bytes": 11949,
+      "sha256": "211d454e98c385e10e0cef1bfd2fb5680767b7e13c2fe9f0f6969da7dc20553d"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/成片检查.txt",
+      "group": "project",
+      "bytes": 2289,
+      "sha256": "fd278f4ec1ce1b18db8d60fb52840620ea0c711e49b42e9e7fc22272a90174be"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/成片验证数据.json",
+      "group": "project",
+      "bytes": 3020,
+      "sha256": "4bec38cb60b6de6078044e9314e6b10fce9d55f42fb1d6ae934585cf219c951a"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/文件校验_SHA256.txt",
+      "group": "project",
+      "bytes": 18365,
+      "sha256": "dd84422fa6ba1d7a14eee794a230475345d983a20494f9ac5515d288b58b1e57"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/01_clay.jpg",
+      "group": "project",
+      "bytes": 73133,
+      "sha256": "b3620b77075f59b7af83f97150fe450c765152650b32fed292e7b437fe2735ab"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/01_render.jpg",
+      "group": "project",
+      "bytes": 358023,
+      "sha256": "dcada42fa9b1fdd70ed7cccc21ecc019f29240dc7e44584ec2e8347f4c84b33c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/02_clay.jpg",
+      "group": "project",
+      "bytes": 261745,
+      "sha256": "f9eebc268ac75c554b4f67baac885741a6eed7cdc0388f17bf0266a64c040ef0"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/02_render.jpg",
+      "group": "project",
+      "bytes": 408624,
+      "sha256": "781f1b9739d71427e861f0e60e2f3a4a57f490d872ea23c35598abf06e914678"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/03_clay.jpg",
+      "group": "project",
+      "bytes": 228233,
+      "sha256": "3d527f933cd3fc2695870f5a1c8ad5a71175f9789731ab8d7d693899f6e9bb8b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/03_render.jpg",
+      "group": "project",
+      "bytes": 426741,
+      "sha256": "bfb0c4015db6dc72a6a4c129167c20947d14a0fe5f50be6fead3155b5fc93048"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/04_clay.jpg",
+      "group": "project",
+      "bytes": 338982,
+      "sha256": "da21843a7cea940ffdfbb2cdd88dbed8abba1dec45f9372f48db44f0dbe1fe97"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/04_render.jpg",
+      "group": "project",
+      "bytes": 307404,
+      "sha256": "9fc1cc964eaf8c835541041c2a782dc5ba4b08c62770d1e87e9003507a32c245"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/05_clay.jpg",
+      "group": "project",
+      "bytes": 32484,
+      "sha256": "ce9642fe5e65e0f6ea05b749d1f6f7b9d77eb98650288377b44374d57800abe5"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/05_render.jpg",
+      "group": "project",
+      "bytes": 410420,
+      "sha256": "0b9578e69222f6639cf042e6b582a3f2e079005c15cec19892ecb2bd064d65f2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/06_clay.jpg",
+      "group": "project",
+      "bytes": 202290,
+      "sha256": "a7017155e865127be126895bb53e545dc24829b8265973acf664fdd476be2e0c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/06_render.jpg",
+      "group": "project",
+      "bytes": 225812,
+      "sha256": "ac64b9322bb0d166baad5cdcf83102e4529e654d440d441a62a72d26a58932c3"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/07_clay.jpg",
+      "group": "project",
+      "bytes": 533212,
+      "sha256": "5d3943014b4dd65c26cfa13aef47eb23ee929de93c029f15e07b5dc1830d8c1b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/07_render.jpg",
+      "group": "project",
+      "bytes": 408968,
+      "sha256": "b0cbd52b2ffb26e3cbe798ca2e8a7ffaa3c3510e4dcf565e95782f5d9af5cbe7"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/08_clay.jpg",
+      "group": "project",
+      "bytes": 648999,
+      "sha256": "593e7a18caca90d8fc18c65f02c2a07420d7ed384e84f59a9c3b2094fa00d0e2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/08_render.jpg",
+      "group": "project",
+      "bytes": 688511,
+      "sha256": "a2616707c134b5fcef1e6f9cf719950694af16c0ff48250a0c53fe11f16f6bad"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/09_clay.jpg",
+      "group": "project",
+      "bytes": 133959,
+      "sha256": "d8f29674d0c88bc1a5c1360001892edc773ace0328ed3cd915c697611dfff643"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/09_render.jpg",
+      "group": "project",
+      "bytes": 343391,
+      "sha256": "40afc6427706b1acafaffa58c2c97b3117014362f12785e9d88bff07cd100a1b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/10_clay.jpg",
+      "group": "project",
+      "bytes": 450020,
+      "sha256": "f5c1a6aac5c561cc9b6611405a15fc2bf4301fe5b89e9d4e18ec64e3dfaa53bc"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/10_render.jpg",
+      "group": "project",
+      "bytes": 668025,
+      "sha256": "85869f9f23ae2817ff0292e87348fd28aaa1ff4a2db04f3f6364410e297ef85e"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/11_clay.jpg",
+      "group": "project",
+      "bytes": 284030,
+      "sha256": "53bc5ed112666b5a5c13f6ad9d6c9ea67a712d486aedea541c59789043eed4a0"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/11_render.jpg",
+      "group": "project",
+      "bytes": 346593,
+      "sha256": "c1c5dc3440757b5acf868d06fa4544517aeb81e2f8c55a95465df8e94b5aded6"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/12_clay.jpg",
+      "group": "project",
+      "bytes": 369613,
+      "sha256": "706fa0cefd06c29cbdb4a455d32edfb1daf71ec7943ffe2579581885035a0c37"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/12_render.jpg",
+      "group": "project",
+      "bytes": 695490,
+      "sha256": "8138864c63a4cd4108222ffffffe4a089083a9eef9755cee6fd6150bb4144a91"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/13_clay.jpg",
+      "group": "project",
+      "bytes": 66848,
+      "sha256": "496f5d7d5a1d38a5f3334737493eb259b02a417e710ce8e60b74d5caac4d3cd7"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/13_render.jpg",
+      "group": "project",
+      "bytes": 135345,
+      "sha256": "b8aee31267125bacc70df3611bf81359607b176c5d9033f179357efa3a32fc6c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/14_clay.jpg",
+      "group": "project",
+      "bytes": 370804,
+      "sha256": "2b96ea5fbc1a0eedec3b074c3b4c73a3788f75ea5b8f23f7c05f505d9da1d890"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/14_render.jpg",
+      "group": "project",
+      "bytes": 469776,
+      "sha256": "36a21b6781b3128c6fdf407dba9bd41cf6f1bf98c134225f599d1680a5efb04d"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/15_clay.jpg",
+      "group": "project",
+      "bytes": 316808,
+      "sha256": "8bf2d4986f74e600e847867e86e3bbdb9489ea9317a03cb7f9397a4b202bec35"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/15_render.jpg",
+      "group": "project",
+      "bytes": 356681,
+      "sha256": "ffa63ca2e75231d291fbfc6375333ddcf2a3551917feb0457fbca71f41314fe1"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/16_clay.jpg",
+      "group": "project",
+      "bytes": 245048,
+      "sha256": "6c7bd624b51b6190ed800fa2859b274c1a7a5572c55c7064266098f0f2f495ee"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/16_render.jpg",
+      "group": "project",
+      "bytes": 416351,
+      "sha256": "fbf09f9cc4197e73d68a052a804380b4b6c7e05afe005a0290be5f17e4d4768a"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/17_clay.jpg",
+      "group": "project",
+      "bytes": 269411,
+      "sha256": "d7bdbc712395e0e105d790da5236cd8f4fc56f4b01e1d81b1f6b7e70bced8029"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/模型对照/17_render.jpg",
+      "group": "project",
+      "bytes": 431377,
+      "sha256": "ee6b90a3f52c886277a615b0ba749da72462e237b933eee9971b4a8e79475f0a"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/arrival.jpg",
+      "group": "project",
+      "bytes": 43817,
+      "sha256": "e5f46a3fcb05e09b7e559f53baf00306d0e1e89494a4b208a342367a8130754d"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/campus.jpg",
+      "group": "project",
+      "bytes": 48530,
+      "sha256": "cd52d7794d83bee0ea759b113db1007f21ca7a28a0f654a5b8a15a448ab38f84"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/city.jpg",
+      "group": "project",
+      "bytes": 56404,
+      "sha256": "06400588d30505d125ef734dd23fe8db9f498e0c4427222c195509100b0989b3"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/eyes.jpg",
+      "group": "project",
+      "bytes": 49405,
+      "sha256": "44ef70903f4bda7d845af5f584f0831ba39714b963a3fb37566d9d183a8cef0b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/head.jpg",
+      "group": "project",
+      "bytes": 38508,
+      "sha256": "cca77e16388a404d43a4381018b11eb9647af6e3d0ed5387ad519c40b41153ce"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/hero.jpg",
+      "group": "project",
+      "bytes": 51586,
+      "sha256": "c40cb3456636795b974e442bba95dd6e6e1f1945a909ec67f39258ee3db64cd5"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/interior.jpg",
+      "group": "project",
+      "bytes": 56835,
+      "sha256": "f84c0da332ede12a49fba4bbc3a916b3c5e571975941f72f3f5358fe5cc819e1"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/lake.jpg",
+      "group": "project",
+      "bytes": 28321,
+      "sha256": "b770172d4cb1d4b6783eb2ae0060f0709b6a5b8bd860923da0ae80d050cd745b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/open.jpg",
+      "group": "project",
+      "bytes": 52846,
+      "sha256": "f07d5e7720afd31e8ef08fd3dcf82fc8b7c0d8ce435e25e96e241387f6791966"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/platform.jpg",
+      "group": "project",
+      "bytes": 48783,
+      "sha256": "1ff197c48ad5c727b467d4f926a50e92dc27a6655b5e9d5bd8f6bc654e6941c6"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/plaza.jpg",
+      "group": "project",
+      "bytes": 41680,
+      "sha256": "bf99ad5ccf233792d6738cf367f1e554e80f2cbdd5b0681ad6efaa16fa0b2dbd"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/running.jpg",
+      "group": "project",
+      "bytes": 33028,
+      "sha256": "93d9b6ef4d160b22946eaca2f20dae292196e563cddcf8c5b5b32886f47ec8c0"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0029.jpg",
+      "group": "project",
+      "bytes": 35583,
+      "sha256": "7b421f6c30624b6720296b2cc7534ca0a7e5d223df427c41b3e7610bcc58b58e"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0138.jpg",
+      "group": "project",
+      "bytes": 69063,
+      "sha256": "2858b0915161c934fd909aea05bddf33a5ce1c963d39b7114aa523ac3cf2fb98"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0191.jpg",
+      "group": "project",
+      "bytes": 46191,
+      "sha256": "8df377d41a84d330128cf569027cea0da4db76b59fbd398dd3a937f2a15698ec"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0323.jpg",
+      "group": "project",
+      "bytes": 63807,
+      "sha256": "ae0e1953000855bd1717ddd911b87cc35170c39d9d8c28cd09cdeaf9550a4d2d"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0365.jpg",
+      "group": "project",
+      "bytes": 77495,
+      "sha256": "6e472764d8bb63d84e746b8bc706b1aac11273bdcb163912020a16c6bac5a07b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0477.jpg",
+      "group": "project",
+      "bytes": 58622,
+      "sha256": "3e21c3675d2addd7b66140387c6b4c4d2c12256b294f905190c5908783a40360"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0725.jpg",
+      "group": "project",
+      "bytes": 60054,
+      "sha256": "5c7d3fba9a6ee998b31ca357a89a04e320eead0d917fbf67effc02f88b40cc26"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0783.jpg",
+      "group": "project",
+      "bytes": 52970,
+      "sha256": "f1ef925d0018bb0c7695064a1449b2087de7435dcf369b9b179af9efe9e1224f"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0846.jpg",
+      "group": "project",
+      "bytes": 63588,
+      "sha256": "6e34836379f4cdf288ab08578db889b14e345871c46bd3014c8a166aa71bb3c9"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/s0886.jpg",
+      "group": "project",
+      "bytes": 51896,
+      "sha256": "02d0940aa120c256ffbd836d58056417a5a9592ec98483b629ba70c9f1866bdc"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/station.jpg",
+      "group": "project",
+      "bytes": 19201,
+      "sha256": "82df4e14dcb59944fa6c2b0ca7d43bd92187248d2b9fef2a1091885b9db1c7de"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/tiaoxi.jpg",
+      "group": "project",
+      "bytes": 46035,
+      "sha256": "238234f5b399c47fa1d90de15f009166dcd79fb0c8c6d0c23ff77ceabd086093"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/viaduct.jpg",
+      "group": "project",
+      "bytes": 61034,
+      "sha256": "cb86f8a16eb6de269e574ff1b25c5089cfb81eba1cbb429626e1e9222cd92ecb"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/wetland.jpg",
+      "group": "project",
+      "bytes": 40606,
+      "sha256": "19e9f9a57969123cd04880abd712c6258e9df28823fe514295bbece3c120b2ef"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/windshield.jpg",
+      "group": "project",
+      "bytes": 37722,
+      "sha256": "2e047142e3aceaca05ad8fff792631a9e1ba2624188bea347686eda5e2102997"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_说明与参考/镜头预览/封面.jpg",
+      "group": "project",
+      "bytes": 356720,
+      "sha256": "baeb7b10a62a5e5541eb512c586f7990fd1c841708734203e188037c88f230f4"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/04_重渲全片1080p.cmd",
+      "group": "project",
+      "bytes": 198,
+      "sha256": "028ac8de1bdc123c8125d2dce9439030a5d73a25a964e3137237fcd8b45f1822"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/captions.py",
+      "group": "project",
+      "bytes": 8064,
+      "sha256": "fe1fe1ce0983d000e6cf076018d1cbbb0f52763c47acdf09484915627c061d77"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/device.py",
+      "group": "project",
+      "bytes": 1681,
+      "sha256": "1bd56f99d613f629b4845334ae919e625f89cfadcd74546c27ee4a9b55fe5f18"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/encode.py",
+      "group": "project",
+      "bytes": 7220,
+      "sha256": "de41eaa201f50b43e978191900ef89729303044c5661303670f388d7d86f760b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/grade.py",
+      "group": "project",
+      "bytes": 2221,
+      "sha256": "f12969fba0a62f10b8f5a76aeb957b255faaf96232d6cf893dd19ee1d060ff07"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/rebuild.py",
+      "group": "project",
+      "bytes": 9313,
+      "sha256": "a947f55ba9214eba1a24deb1ea86970c9ffec1ec19ebe1552387676f68157290"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/run.cmd",
+      "group": "project",
+      "bytes": 1103,
+      "sha256": "7b41ed46bbdd045d0b49bb822cd77fdb88d3e784900126044e9a2fb7d5242cca"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_渲染工具/timeline.py",
+      "group": "project",
+      "bytes": 9009,
+      "sha256": "2038f0cde90e7eb1eb8ffab756b73ec5cbb52d681b2c582be345b462020876fa"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/05_用表格更新字幕.cmd",
+      "group": "project",
+      "bytes": 299,
+      "sha256": "46199b97d61153010b5795688de626b52ce36bce5863cda445203294370ea1ff"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/06_指定帧导出4K剧照.cmd",
+      "group": "project",
+      "bytes": 349,
+      "sha256": "e6de1f47c26ef418d97218b6078c116a1d8742ef94b0dcdd0a25e92e7bda648b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/07_指定镜头重渲4K.cmd",
+      "group": "project",
+      "bytes": 337,
+      "sha256": "2371772193daba6c2c73b4051d57cc8f3e6c2a308b9e479e38aaa34b46d83a65"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/08_续渲未完成的任务.cmd",
+      "group": "project",
+      "bytes": 202,
+      "sha256": "892dd356bf1cb0ea2440b860c950bff8872a248a015f2bcabbe11d3b4e8df303"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/09_浙工大备用航拍机位.cmd",
+      "group": "project",
+      "bytes": 200,
+      "sha256": "a76371f9f5cfa8ddb9fa52ad557f2d6353fa6c50b400e88b7a55bd5ca0481190"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/10_快速渲染720p样片.cmd",
+      "group": "project",
+      "bytes": 201,
+      "sha256": "ed29c5a5b6bb9712b5eb33658c1526ef6681178c994b76109931e50c78308684"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/11_高采样重渲4K.cmd",
+      "group": "project",
+      "bytes": 200,
+      "sha256": "3de7d61b48f09ba24f9024aee8d017c83bff2e49b7a778f8e5bebb1a4add8ce5"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/index.html",
+      "group": "project",
+      "bytes": 44918,
+      "sha256": "713f0b2a51bcb6d05b9f3a102b3e34f207741e08fa87956b85a9db939586d9ce"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/先读我.txt",
+      "group": "project",
+      "bytes": 8890,
+      "sha256": "18133d8390b8bef9b0dac1157f4da171beb8af576bbc4ee130cb5fcacd0267d2"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒_1080p.mp4",
+      "group": "filmhd",
+      "bytes": 75341335,
+      "sha256": "41f6b5d34bb41def36d8bb44d06646a5aee76e0aef046114838a04acf22a5525"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒_4K.mp4",
+      "group": "film4k",
+      "bytes": 480449682,
+      "sha256": "a982288af12eca032d1160a6f301b87e4da7142829e6b6df4e9cc3e3b173128c"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒_轻量分享.mp4",
+      "group": "project",
+      "bytes": 26912562,
+      "sha256": "e9c94819215d778c20faa04baf875016a39598208904671b8a41f8738689b49e"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒剪辑.blend",
+      "group": "project",
+      "bytes": 92320,
+      "sha256": "4d1dc2c1f58ae2bd30a84d026fac1972e9ae1f36dd426db2aee8a557869ff72b"
+    },
+    {
+      "path": "杭德市域铁路_写实版37秒/杭德市域铁路_三维总装.blend",
+      "group": "project",
+      "bytes": 419300,
+      "sha256": "63a6fe30135c8fa72fbe946a6b338348e9d3969b6b33c28a922b73f424df9e6b"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/封面预览.jpg",
+      "group": "covers",
+      "bytes": 493333,
+      "sha256": "a971cf874c26644f0169689837bfa433d1f833349e1e62cc1fea550623c3045b"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/横版_1920x1080.jpg",
+      "group": "covers",
+      "bytes": 890742,
+      "sha256": "9db98aade1ba84eabcc58a3a561a96597add444f5ce29f0add195f42d88dd1e3"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/横版_3840x2160.png",
+      "group": "covers",
+      "bytes": 12117112,
+      "sha256": "7f5331c884849ed6ddb6ad5c3eab0a713a8234b7e80dbd4404609ced4366d7a4"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/竖版_1080x1920.jpg",
+      "group": "covers",
+      "bytes": 707986,
+      "sha256": "aa961bea6d7e7558719cda4b22f5c5b34d294920a89bfac5f17813fbaf6f286e"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/竖版_2160x3840.png",
+      "group": "covers",
+      "bytes": 9706128,
+      "sha256": "e178595cdaae32f802ebbbeb754c0ece8918a3d77a3bf70f49108cb3b11826b1"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/使用说明.txt",
+      "group": "covers",
+      "bytes": 2524,
+      "sha256": "e348c33b399aeb415e3ba13bd7cdf70c4238e99b2d65d5cfb11a5197d9e990aa"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/材质与环境来源.csv",
+      "group": "covers",
+      "bytes": 1360,
+      "sha256": "42ec04048714b62f4bd7b6c181b526a6249bbcb52dcdc159e6bb83f5e60f4a32"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/杭德市域铁路_书法片名.png",
+      "group": "covers",
+      "bytes": 730060,
+      "sha256": "84b54f6b1be47b3a9181dd64092a955cc5605628ea263edad370dfb64872d58f"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/横版_分层封面.psd",
+      "group": "covers",
+      "bytes": 30327874,
+      "sha256": "f796f7d91698ba0349a3a6b1606523a5ac8d9e17f591f4b1e7d2097de80e2094"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/横版_无字原图.png",
+      "group": "covers",
+      "bytes": 32000577,
+      "sha256": "d12cb8e636204138ef73e889b9f91758c4515d4c649d65f697e74f6aadcc6923"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/横版_晨光出弯.blend",
+      "group": "covers",
+      "bytes": 56608468,
+      "sha256": "1fc65a543c9792f499d8b3ac04f3c4eac94231175d87521f979384550b9a1502"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/横版_透明标题.png",
+      "group": "covers",
+      "bytes": 377617,
+      "sha256": "2ddc28609cb94561e2907215e925bbdec9c6505ca170f133a10029726dcc1208"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/竖版_分层封面.psd",
+      "group": "covers",
+      "bytes": 25940234,
+      "sha256": "e55f4ef5d2f42b30a1a38fe90ab83bcc993f1923432d82dca580b2f449c1b080"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/竖版_山间来车.blend",
+      "group": "covers",
+      "bytes": 58817887,
+      "sha256": "380a71772b977a8a5acf65aa833efcfed27449a6d93b188370d709ce8d1cc47c"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/竖版_无字原图.png",
+      "group": "covers",
+      "bytes": 31177377,
+      "sha256": "a5282975226d0186c01e3537d97e6a3cda4c5d88bfcf1d34f8750b4a04ee42b8"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/竖版_透明标题.png",
+      "group": "covers",
+      "bytes": 352486,
+      "sha256": "db51c916b04aba6ee8daed2068a098cdde4b34b454b96d1066e5ed9c3e5a9e91"
+    },
+    {
+      "path": "杭德市域铁路_横竖封面/设计源文件/题字生成提示词.txt",
+      "group": "covers",
+      "bytes": 2069,
+      "sha256": "1a0cea72d4ce15a4e4d95e6980805b27065e1170b0e0369fc3cf068c3f68f1aa"
+    }
+  ],
+  "assets": [
+    {
+      "name": "01-HangDe-3D.zip",
+      "group": "project",
+      "title": "37 秒三维工程、轻量预览、备用机位和声音",
+      "bytes": 832983407,
+      "sha256": "9780ed5231f6c8d85b86d91d40a642dcbb654ebb7a3cabf7ac5e0ea11f32d8ee",
+      "kind": "zip"
+    },
+    {
+      "name": "02-HangDe-1080p.mp4",
+      "group": "filmhd",
+      "title": "1080p 成片",
+      "bytes": 75341335,
+      "sha256": "41f6b5d34bb41def36d8bb44d06646a5aee76e0aef046114838a04acf22a5525",
+      "kind": "file",
+      "target": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒_1080p.mp4"
+    },
+    {
+      "name": "03-HangDe-4K.mp4",
+      "group": "film4k",
+      "title": "4K 成片",
+      "bytes": 480449682,
+      "sha256": "a982288af12eca032d1160a6f301b87e4da7142829e6b6df4e9cc3e3b173128c",
+      "kind": "file",
+      "target": "杭德市域铁路_写实版37秒/杭德市域铁路_37秒_4K.mp4"
+    },
+    {
+      "name": "04-HangDe-4K-Clean.mp4",
+      "group": "clean",
+      "title": "4K 无叠加字幕剪辑源",
+      "bytes": 891548544,
+      "sha256": "665e690e37cafdb8b179ec7934585d60ce44c9f259a40fc82571fca5c21b0ba0",
+      "kind": "file",
+      "target": "杭德市域铁路_写实版37秒/02_后期/杭德市域铁路_37秒_4K无字幕.mp4"
+    },
+    {
+      "name": "05-HangDe-Covers.zip",
+      "group": "covers",
+      "title": "横竖封面、PSD 与 Blender 机位",
+      "bytes": 247650659,
+      "sha256": "3ddbf7376d7c6be927e6c3bacf285c7469d096a0f60a29b6ab9b4eacf8f7f65b",
+      "kind": "zip"
+    },
+    {
+      "name": "06-HangDe-Index.zip",
+      "group": "reference",
+      "title": "实景资料出处与原站链接，不含实拍文件",
+      "bytes": 17021,
+      "sha256": "1a22e1afec147009ca1c4c62df1b888f4154e384767f8bc3ae6dabd3f5b43453",
+      "kind": "zip"
+    },
+    {
+      "name": "07-HangDe-Edit.zip",
+      "group": "edit",
+      "title": "母版工程、透明字幕、EDL 和分轨",
+      "bytes": 64621620,
+      "sha256": "a550c9a7730cdaeb857ffc0019d73e08ae8ef9a3c64c98958d3846b516283d2c",
+      "kind": "zip"
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.001",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 01",
+      "bytes": 503316480,
+      "sha256": "18c87b6e9ebb384e91c1c29e02eff4d92416f6cdb12cb6088da945a5a1dc760f",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 1
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.002",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 02",
+      "bytes": 503316480,
+      "sha256": "2fc67ef36a765442555b5f74fa9fc68df81f3d5ddf65fec82b9e31eba360f4cf",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 2
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.003",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 03",
+      "bytes": 503316480,
+      "sha256": "57c03af43d350bed44c705f8d4c68465558f94da9b42795a641160d9dbcc6254",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 3
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.004",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 04",
+      "bytes": 503316480,
+      "sha256": "24b052277bb1c1b61a4d1f19e1a1b22a2dd044aac6725637648da4059d1a4ac1",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 4
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.005",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 05",
+      "bytes": 503316480,
+      "sha256": "f0729be453f7bb15ba0cb6e84d4b307aff79a99ec16e3c41f21105f5b4ee8f71",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 5
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.006",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 06",
+      "bytes": 503316480,
+      "sha256": "c2a2736940f23120d17f352c654aab7281a06e8693f40778ea051391fafdda0c",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 6
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.007",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 07",
+      "bytes": 503316480,
+      "sha256": "41a9b6c112e68242a2822563286c37164a795e08efee2ac06b99f9a53c3fa606",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 7
+    },
+    {
+      "name": "08-HangDe-ProRes422HQ.mov.008",
+      "group": "prores",
+      "title": "ProRes 422 HQ 无字母版 · 分卷 08",
+      "bytes": 60052834,
+      "sha256": "163332d241f2582cf1bdf61e9d2ab151c5cd4dcea007c56ec89b138f46d58afa",
+      "kind": "part",
+      "target": "杭德市域铁路_37秒_后期母版/01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "part": 8
+    },
+    {
+      "name": "09-HangDe-Source.zip",
+      "group": "source",
+      "title": "三维建模与封面代码、CC0 材质、天空和树木",
+      "bytes": 66443646,
+      "sha256": "a934caa17db82d7620821f5708ffb7421fe938441d4ee12e7d6707116cce8100",
+      "kind": "zip"
+    }
+  ]
+}

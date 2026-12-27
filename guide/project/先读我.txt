@@ -1,0 +1,84 @@
+杭德市域铁路
+从西湖，到莫干山下　　37 秒　　25 帧／秒　　925 帧
+
+观看
+双击 index.html 即可在本机浏览。用 Chrome 或 Edge 打开，点击站名或镜头可以跳转，暂停后可以用方向键逐帧查看。切换有字、无字会保持时间位置。点“白模对照”可拖动分界线，核对同一机位的三维结构和材质效果。
+播放器如遇解码卡顿，可用根目录的 1080p 或轻量版 MP4。完整 4K 片在同一目录。无字幕版保留声音，位于 02_后期。两版均由三维渲染帧合成。04_说明与参考 下有全片镜头图、4K 剧照和建模依据。
+
+三维模型
+在播放器里点“旋转看模型”，或打开 04_说明与参考 里的《三维模型查看.html》。四组可旋转的模型来自第 7、14、15、17 镜。鼠标拖动旋转、滚轮缩放、右键平移。点眼睛图标可隐藏外壳、车门或屋顶。移动设备可用单指旋转、双指平移和缩放。页面需要 WebGL 2 和新版 Chrome 或 Edge。
+模型页从指定帧提取主体的基础网格，只用于检查形体和空间关系。第 15 镜展示首节车和站台的局部剖面，便于对照地面的国铁德清站。简色和白模均省略了部分环境、反射和材质细节。修改工程不会自动更新此页。
+
+片中位置
+00.00 秒　西湖晨光
+02.20 秒　从黄龙体育中心站出发
+11.52 秒　银黄四节编组通过曲线
+17.88 秒　飞跨东苕溪
+20.04 秒　下渚湖
+22.20 秒　地信小镇与凤栖湖
+24.36 秒　浙工大莫干山校区站墙面
+26.08 秒　浙江工业大学莫干山校区校门与教学楼
+29.76 秒　德清高铁站地下进站
+32.20 秒　车门和站台门打开
+33.92 秒　国铁德清站站房与前广场
+
+直接修改
+使用 Blender 4.5 LTS，交付测试版本为 4.5.16。请保持文件夹结构，把压缩包完整解压到可写目录。所有工程均使用相对资源路径。
+要改列车、建筑、灯光和摄影机，请打开 01_三维场景 中对应镜头的 .blend。文件带全片帧号，用小键盘 0 检查相机取景，F12 渲染当前帧。材质、网格、车站立体字和动画已保存在场景中，无需下载素材。每个场景是独立副本，同一物件在不同镜头内要分别修改。代表帧为 323、725、783、846、886。
+要看 17 个三维场景在一条时间线上的关系，打开《杭德市域铁路_三维总装.blend》。第 1 轨链接 17 个三维场景，第 2、3 轨是衬底和字幕，第 4、5 轨是环境及列车声和器乐。按 Home 查看全片。实时预览只用于检查机位，F12 使用场景渲染。总装同时加载所有场景，内存紧张时用单镜头和批渲命令。
+只改剪辑、字幕或声音时，打开《杭德市域铁路_37秒剪辑.blend》。它从 02_后期 读取已调色的 4K 无字幕画面和两条独立 WAV，不需要重新计算三维光照。已交付的三维源文件有改动时，请重渲变更镜头，并在剪辑时间线中替换对应画面，或直接用 02 批渲全片。
+片中景物均为三维场景。片名、站点字幕、调色和混音在后期完成。原始渲染保留景深和运动模糊，成片另做了高光柔化、曲线、细微暗角和颗粒。总装直接输出与调色成片会有色彩差异。立面、车内标识、地貌和行车动态基于资料近似重建，详见 04_说明与参考。
+
+Windows 本机渲染
+第一次运行建议选 01。命令会在本机输出目录另建任务，保留已交付文件。02、04、10、11 按 01 目录中的 17 个独立场景逐个计算，使用固定镜头表，和在剪辑时间线上移动片段互相独立。修改源场景时请保留场景文件名、有效摄影机、画幅和帧号范围。
+01　试渲列车、校门、进站、开门和站房五个关键画面，960 × 540。
+02　按交付设置重渲 4K 全片，有字和无字 MP4，另留原始 PNG 序列。
+03　按自己保存的 37 秒剪辑工程重新输出 MP4。只对剪辑版有效。
+04　重新计算 1920 × 1080 全片。
+05　读取 03_字幕与时间表 中《全线25站_字幕与出处.csv》的站名和短介绍两列，备份并更新字幕图层及 3 份 SRT。请保留 UTF-8 编码、行数和原顺序。每项最多 15 字，建议使用短句。更新后重新打开工程并运行 03。此操作保留交付的播放器与 MP4，片内立体站名、片头片尾和时间点需在各自工程中单独改。
+06　按全片帧号 1 至 925 输出一张 4K 原始剧照。
+07　按序号 1 至 17 重渲单个 4K 镜头，保留画面序列。有 FFmpeg 时还生成带声音、无叠加字幕的 MP4。
+08　续渲最近未完成的 02、04、07、09、10 或 11 任务。中断后请保留“本机输出”中的 job.json 和 frames。续渲时会核对源文件并跳过完整帧，源场景已变动时请另开任务。
+09　只重渲第 14 镜的备用航拍机位，沿校门望向校园中轴。02_后期 内另附这段航拍的 4K 无声 MP4（3.68 秒），可直接替换剪辑工程第 653 至 744 帧的画面，保留原有声音和字幕轨道。
+10　重渲 1280 × 720 的 12 采样动态样片。
+11　将 4K 采样上限提高到至少 128，耗时相应增加。成片使用 54 至 72 的原始场景采样上限。
+输出均在“本机输出”下。4K 全片含帧序列，建议在工程所在分区预留 25 GB 或更多空间。GPU 不可用时会尝试 CPU，耗时受硬件与画面复杂度影响。
+
+本机环境
+请先配置本机的渲染器路径。便携压缩包不包含 Blender、FFmpeg、Python 和商业字体文件。搬到另一台电脑时，请用 Blender 4.5 LTS 和带 libx264、AAC 的 FFmpeg。可以把两个可执行文件的完整路径各写为 05_渲染工具 下 blender-path.txt 和 ffmpeg-path.txt 的首行，不带引号，使用 UTF-8 无 BOM。也可设置 HD_BLENDER 和 HD_FFMPEG 环境变量。FFmpeg 测试版本为 9.0.2。找不到它时，整片工具会尝试 Blender 内置编码，此时不含外部调色。HD_DEVICE 可指定 CPU 或 OPTIX 等本机支持的后端。
+只有命令 05 额外需要 Python 3 和 Pillow。可用 HD_PYTHON 指向解释器。排版使用本机思源黑体系列 Noto Sans SC、华文中宋、DIN Next LT Pro，缺少相应字体时尝试微软雅黑。已交付字幕为透明 PNG，直接重渲不要求这些字体。
+SRT 01 与成片的时间段同步，前 24 站两站同屏，终点单独介绍。SRT 02 按贯通顺序拆分为 25 条，SRT 03 仅含杭德段 9 站。需要外接字幕请选无字幕视频，避免叠字。列车运营安排以发布时的官方信息为准。
+
+开源版
+公开项目 https://github.com/hamiguagua/hangde-railway-3d
+在 Releases 获取 01 至 04 以恢复正片。05 提供封面，06 只提供实拍来源索引，07 与 08 是母版，09 提供制作源码和 CC0 资产，12 按镜头提供 PNG。请从同一发行版还原。署名和授权见项目 RIGHTS.md。
+
+授权与署名
+本项目的原创程序和脚本采用 MIT 许可。作者有权授权的原创三维模型、工程、封面及渲染画面按 CC BY 4.0 提供。衍生作品请保留作者与来源、附上许可链接，并如实说明改动。
+署名示例　《杭德市域铁路 · 从西湖，到莫干山下》，hamiguagua，CC BY 4.0。请补充具体修改内容和以下来源链接。
+来源　https://github.com/hamiguagua/hangde-railway-3d
+许可　https://creativecommons.org/licenses/by/4.0/
+分项说明　https://github.com/hamiguagua/hangde-railway-3d/blob/main/RIGHTS.md
+Poly Haven 环境、材质与植被等资产保持 CC0。其他第三方材料、字体软件、校名和商标等权利归各自权利人。来源资料和署名见仓库说明。画面为个人三维演绎，学校和运营方未参与背书。
+
+MIT License
+
+Copyright (c) 2026 hamiguagua
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

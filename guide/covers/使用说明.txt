@@ -15,3 +15,11 @@
 
 画面说明
 列车与线路来自正片第 7 镜。飞鸟及竖版中的雷峰塔取自第 1 镜，均按封面构图重新布置。远山与雷峰塔是江南意象，画面不代表特定沿线地点的实际视野。三维材质和环境光的出处见同目录的《材质与环境来源.csv》。
+
+授权与署名
+本项目的原创程序和脚本采用 MIT 许可。作者有权授权的原创三维模型、工程、封面及渲染画面按 CC BY 4.0 提供。衍生作品请保留作者与来源、附上许可链接，并如实说明改动。
+署名示例　《杭德市域铁路 · 从西湖，到莫干山下》，hamiguagua，CC BY 4.0。请补充具体修改内容和以下来源链接。
+来源　https://github.com/hamiguagua/hangde-railway-3d
+许可　https://creativecommons.org/licenses/by/4.0/
+分项说明　https://github.com/hamiguagua/hangde-railway-3d/blob/main/RIGHTS.md
+Poly Haven 环境、材质与植被等资产保持 CC0。其他第三方材料、字体软件、校名和商标等权利归各自权利人。来源资料和署名见仓库说明。画面为个人三维演绎，学校和运营方未参与背书。

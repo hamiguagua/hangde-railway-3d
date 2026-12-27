@@ -1,0 +1,120 @@
+{
+  "subtitles": {
+    "stations": [
+      "黄龙体育中心站",
+      "文三路站",
+      "学院路站",
+      "翠柏路站",
+      "北大桥站",
+      "和睦站",
+      "花园岗站",
+      "渡驾桥站",
+      "祥园路站",
+      "杭行路站",
+      "金德路站",
+      "逸盛路站",
+      "双陈站",
+      "云会站",
+      "东山漾站",
+      "仁和站",
+      "启航路站",
+      "八字桥站",
+      "下渚湖站",
+      "舞阳站",
+      "地信小镇站",
+      "春晖公园站",
+      "德清体育中心站",
+      "浙工大莫干山校区站",
+      "德清高铁站"
+    ],
+    "plates": 16,
+    "SRT": [
+      16,
+      25,
+      9
+    ],
+    "reference_rows": 91
+  },
+  "media": [
+    {
+      "name": "杭德市域铁路_37秒_1080p.mp4",
+      "codec": "h264",
+      "size": "1920x1080",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": true,
+      "bytes": 75341335,
+      "sha256": "41f6b5d34bb41def36d8bb44d06646a5aee76e0aef046114838a04acf22a5525",
+      "fps": 25
+    },
+    {
+      "name": "杭德市域铁路_37秒_4K.mp4",
+      "codec": "h264",
+      "size": "3840x2160",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": true,
+      "bytes": 480449682,
+      "sha256": "a982288af12eca032d1160a6f301b87e4da7142829e6b6df4e9cc3e3b173128c",
+      "fps": 25
+    },
+    {
+      "name": "杭德市域铁路_37秒_轻量分享.mp4",
+      "codec": "h264",
+      "size": "1280x720",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": true,
+      "bytes": 26912562,
+      "sha256": "e9c94819215d778c20faa04baf875016a39598208904671b8a41f8738689b49e",
+      "fps": 25
+    },
+    {
+      "name": "14_浙工大校园中轴_备用航拍_4K无声.mp4",
+      "codec": "h264",
+      "size": "3840x2160",
+      "duration": "03.68",
+      "frames": 92,
+      "hasAudio": false,
+      "bytes": 90397526,
+      "sha256": "e548960b811218f851eed27409945dfbcd561f8d22cb17704ad7fa49d850c810",
+      "fps": 25
+    },
+    {
+      "name": "杭德市域铁路_37秒_4K无字幕.mp4",
+      "codec": "h264",
+      "size": "3840x2160",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": true,
+      "bytes": 891548544,
+      "sha256": "665e690e37cafdb8b179ec7934585d60ce44c9f259a40fc82571fca5c21b0ba0",
+      "fps": 25
+    },
+    {
+      "name": "01_杭德市域铁路_4K无字_ProRes422HQ.mov",
+      "codec": "prores",
+      "size": "3840x2160",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": true,
+      "bytes": 3583268194,
+      "sha256": "ec0fc7308f1d19fc312311fc763b259119e03ba3eb38c3abab3dbbccdff43e2b",
+      "fps": 25
+    },
+    {
+      "name": "02_片名与25站字幕_4K透明.mov",
+      "codec": "qtrle",
+      "size": "3840x2160",
+      "duration": "37.00",
+      "frames": 925,
+      "hasAudio": false,
+      "bytes": 51714356,
+      "sha256": "eca254efb34649201ceb96b147040202364543dd328b261fc6be7f6bc28bcaef",
+      "fps": 25
+    }
+  ],
+  "links": 39,
+  "scenes": 17,
+  "source_frames": 925
+}
